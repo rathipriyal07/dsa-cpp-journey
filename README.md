@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0014-longest-common-prefix) |
 | [1480-running-sum-of-1d-array](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0412-fizz-buzz) |
@@ -40,4 +42,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0344-reverse-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
