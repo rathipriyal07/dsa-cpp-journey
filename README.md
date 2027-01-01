@@ -22,11 +22,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0242-valid-anagram) |
 ## String
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0412-fizz-buzz) |
 ## Simulation
@@ -46,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0014-longest-common-prefix) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/rathipriyal07/dsa-cpp-journey/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
